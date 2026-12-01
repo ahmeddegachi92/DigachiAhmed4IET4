@@ -1,0 +1,29 @@
+$kind: http-request
+name: http://localhost:8081/api/vehicules/update
+description: ""
+url: http://localhost:8081/api/vehicules/update
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"idVehicule\": 1,\r
+
+    \    \"immatriculation\":\"123TU456\",\r
+
+    \    \"marque\":\"BMW\",\r
+
+    \    \"modele\":\"Serie 5\",\r
+
+    \    \"categorie\":\"BERLINE\",\r
+
+    \    \"tarifJournalier\":120000,\r
+
+    \    \"statut\":\"LOUE\",\r
+
+    \    \"agence\": null,\r
+
+    \    \"equipements\": null\r
+
+    }"
+order: 1792408923829

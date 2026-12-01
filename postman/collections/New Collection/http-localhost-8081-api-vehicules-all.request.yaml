@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:8081/api/vehicules/all
+description: ""
+url: http://localhost:8081/api/vehicules/all
+method: GET
+order: 1792408923827

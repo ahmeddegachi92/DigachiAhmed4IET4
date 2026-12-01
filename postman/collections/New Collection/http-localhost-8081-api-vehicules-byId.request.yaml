@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:8081/api/vehicules/1
+description: Lire un vehicule par son id
+url: http://localhost:8081/api/vehicules/1
+method: GET
+order: 1792408923828

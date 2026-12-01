@@ -1,0 +1,16 @@
+package tn.esprit.digachiahmed4iet4.WebController.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class EquipementDTO {
+    private Long idEquipement;
+    private String libelle;
+    private int quantite;
+}

@@ -1,0 +1,27 @@
+$kind: http-request
+name: http://localhost:8081/api/vehicules/add
+description: ""
+url: http://localhost:8081/api/vehicules/add
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"immatriculation\":\"123TU456\",\r
+
+    \    \"marque\":\"BMW\",\r
+
+    \    \"modele\":\"Serie 3\",\r
+
+    \    \"categorie\":\"CITADINE\",\r
+
+    \    \"tarifJournalier\":100000,\r
+
+    \    \"statut\":\"DISPONIBLE\",\r
+
+    \    \"agence\": null,\r
+
+    \    \"equipements\": null\r
+
+    }"
+order: 1792408923826
